@@ -10,12 +10,6 @@ Paste or attach the passage, say where it comes from, and tell Claude who you te
 
 > Make a 45 minute lesson from this passage for Grade 8. We are a public school.
 
-To install it in Claude Code:
-
-```
-/plugin install teach-from-the-source --marketplace abdulahigesey0412-pixel/teach-from-the-source
-```
-
 ## What makes it different
 
 * **The text leads.** Students read before anyone explains. The first question can only be answered by looking.

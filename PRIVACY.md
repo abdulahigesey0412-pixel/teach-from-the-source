@@ -6,4 +6,4 @@ This plugin is text that Claude reads. It has no server, no scripts and no track
 * **What it writes:** a teacher plan and a student page, in your conversation or your own folder.
 * **Where it goes:** your conversation is handled by Claude under your own agreement with Anthropic.
 
-Questions: open an issue at https://github.com/abdulahigesey0412-pixel/teach-from-the-source/issues
+Questions: open an issue on this plugin’s GitHub page, linked from its directory listing.

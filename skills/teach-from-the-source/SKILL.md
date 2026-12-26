@@ -41,8 +41,8 @@ Follow `references/LESSON.md`. Write two pieces, each as a page the teacher can 
 
 Take each claim in both pieces back to the numbered passage. Does that line say this, or does it only suggest it? Watch for “if”, “though” and “may”: do not turn a condition into a fact. Correct, mark or remove. Check that the minutes add up, that every question can be answered from what students have been given, and that the setting has been kept throughout.
 
-Where you can start a separate agent, give it the passage and the lesson without your reasoning and let it do this check. Where you cannot, do a second pass yourself.
+Do this as a separate second pass. Start from the passage, not from your draft.
 
 ## Hand it over
 
-Give both pieces, then a few lines: what the check changed, who did it (a separate agent, or you), and the items marked “Check first”, most important first. Offer one useful next step, such as a version for weaker readers or the lesson that follows. Do not say a scholar or expert has approved it.
+Give both pieces, then a few lines: what the check changed, and the items marked “Check first”, most important first. Offer one useful next step, such as a version for weaker readers or the lesson that follows. Do not say a scholar or expert has approved it.
