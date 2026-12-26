@@ -22,9 +22,9 @@
 
 **Under 45 minutes, or a quick draft:** keep Look, Words, Dig and Close, with one or two questions in Dig. Ask who is speaking inside Look, give Words five minutes, and turn Argue into the discussion inside Dig. For a quick draft, keep the plan to one page: drop “Listen for” and the help and challenge notes, and offer them as the next step.
 
-**At any length,** count the tasks. A task is anything students write or discuss: allow no more than one for every eight minutes, and cut the weakest.
+**At any length,** count the tasks. A task is anything students write or discuss: allow no more than one for every eight minutes, and cut the weakest. In 45 minutes that is five: what they notice, two questions in Dig, the big question and the closing answer. “Ask who is speaking” is then a short exchange led by the teacher, built on what students noticed, and is not counted as a task.
 
-**In a public school,** the teacher or a volunteer reads aloud, as a text and never in unison. Named readers from the living communities go at the end of “Ask who is speaking”, two minutes, in labelled spaces in the plan. If a space is still empty, the teacher skips it and does not guess.
+**In a public school,** the teacher or a volunteer reads aloud, as a text and never in unison. If the passage is scripture or a text a faith community still reads as its own, named readers from the living communities go at the end of “Ask who is speaking”, two minutes, in labelled spaces in the plan. If a space is still empty, the teacher skips it and does not guess.
 
 Give the teacher’s words for the main questions, and a likely good answer with its lines.
 
@@ -34,7 +34,7 @@ Give the teacher’s words for the main questions, and a likely good answer with
 
 **If they need more help, or more challenge:** make the task smaller or the thinking deeper. Keep the real words of the passage in front of everyone. A glossed or shortened version sits beside them and is labelled.
 
-**Source table:** only what is not plainly in the text: each reading, named source and “Check first” item, with its line or place. Claims that are plainly in the text carry their line number where they appear.
+**Source table:** only what is not plainly in the text: each reading, line from elsewhere in the same work, named source and “Check first” item, with its line or place. Claims that are plainly in the text carry their line number where they appear.
 
 **If it comes up:** one line for a student who shares a belief or asks what is true, and one if the passage may touch grief or fear. Inside the tradition, send questions of belief to the school’s own teacher or scholar. In an academic setting, thank the student and return to what the text says and what its communities believe.
 
