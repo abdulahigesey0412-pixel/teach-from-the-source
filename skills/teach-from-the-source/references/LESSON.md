@@ -8,9 +8,9 @@
 
 **By the end, students can:** two or three things you could see or hear them do, each tied to lines.
 
-**One question worth arguing:** thoughtful readers could answer it differently, using this passage. Under it, one narrower question that leads there.
+**One question worth arguing:** thoughtful readers could answer it differently, using this passage. Under it, one narrower question that leads there. Use it as the last question in Dig, not as an extra task.
 
-**Words to know:** two to four, taught after the first reading, not before. Use the original script exactly as the teacher gave it. If the teacher’s text gives the meaning, use it. If not, a meaning you supply is “Check first”: list these at the top of the plan under “Confirm these before you print”, with any other “Check first” item that reaches the student page, so it takes the teacher one minute. Old words in a translation, such as “save” for “except”, belong here.
+**Words to know:** two to four, taught after the first reading, not before. Use the original script exactly as the teacher gave it. If the teacher’s text gives the meaning, use it. If not, a meaning you supply is “Check first”: list these at the top of the plan under “Confirm these before you print”, with any other “Check first” item that reaches students, on the page or aloud, so it takes the teacher one minute. Old words in a translation, such as “save” for “except”, belong here.
 
 **The lesson:** phases with minutes that add up to the period.
 
@@ -24,7 +24,7 @@
 
 **At any length,** count the tasks. A task is anything students write or discuss: allow no more than one for every eight minutes, and cut the weakest. In 45 minutes that is five: what they notice, two questions in Dig, the big question and the closing answer. “Ask who is speaking” is then a short exchange led by the teacher, built on what students noticed, and is not counted as a task.
 
-**In a public school,** the teacher or a volunteer reads aloud, as a text and never in unison. If the passage is scripture or a text a faith community still reads as its own, named readers from the living communities go at the end of “Ask who is speaking”, two minutes, in labelled spaces in the plan. If a space is still empty, the teacher skips it and does not guess.
+**In a public school,** the teacher or a volunteer reads aloud, as a text and never in unison. If the passage is scripture or a text a faith community still reads as its own, named readers from the living communities go at the end of “Ask who is speaking”, two minutes, in labelled spaces in the plan. If a space is still empty, the teacher skips it, does not guess, and gives the two minutes to Dig.
 
 Give the teacher’s words for the main questions, and a likely good answer with its lines.
 

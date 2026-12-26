@@ -1,6 +1,6 @@
 {
   "name": "teach-from-the-source",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Turns a scripture or classical text you supply into a ready lesson, with every claim tied to a numbered line and every interpretation given a name.",
   "author": { "name": "Abdulahi Gesey" },
   "keywords": ["teachers", "lesson plan", "religious studies", "classics", "primary sources"],
