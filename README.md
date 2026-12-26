@@ -4,6 +4,10 @@
 
 For teachers of scripture, classics, philosophy and history, in any tradition. You bring the text. You get two things: a plan for you and a page for your students.
 
+## See one it made
+
+[The bread of knowledge](https://abdulahigesey0412-pixel.github.io/microlab-quest/teach-sample/) is a 45 minute Grade 8 lesson on how Frederick Douglass learned to read: a plan for the teacher and a page for the student.
+
 ## Use it
 
 Paste or attach the passage, say where it comes from, and tell Claude who you teach:
