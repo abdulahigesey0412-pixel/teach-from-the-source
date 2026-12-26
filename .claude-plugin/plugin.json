@@ -1,0 +1,11 @@
+{
+  "name": "teach-from-the-source",
+  "version": "0.1.0",
+  "description": "Turns a scripture or classical text you supply into a ready lesson, with every claim tied to a numbered line and every interpretation given a name.",
+  "author": { "name": "Abdulahi Gesey" },
+  "keywords": ["teachers", "lesson plan", "religious studies", "classics", "primary sources"],
+  "license": "MIT",
+  "repository": "https://github.com/abdulahigesey0412-pixel/teach-from-the-source",
+  "privacyPolicyUrl": "https://github.com/abdulahigesey0412-pixel/teach-from-the-source/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/abdulahigesey0412-pixel/teach-from-the-source/issues"
+}

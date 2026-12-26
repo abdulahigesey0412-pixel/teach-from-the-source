@@ -1,0 +1,7 @@
+{
+  "name": "teach-from-the-source",
+  "owner": { "name": "Abdulahi Gesey" },
+  "plugins": [
+    { "name": "teach-from-the-source", "source": "./", "description": "Turns a scripture or classical text you supply into a ready lesson, with every claim tied to a numbered line and every interpretation given a name." }
+  ]
+}
